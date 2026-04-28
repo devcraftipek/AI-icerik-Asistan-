@@ -1,4 +1,5 @@
 **AI Content Assistant (AI İçerik Asistanı)**
+
 AI İçerik Asistanı, kullanıcıların verdikleri metinleri analiz ederek en uygun SEO Anahtar Kelimelerini ve Sosyal Medya Hashtag'lerini saniyeler içinde oluşturan full-stack bir web uygulamasıdır.
 Proje, modern bir API mimarisi (FastAPI) ile yapay zekanın (OpenAI) gücünü bir araya getirir.
 
