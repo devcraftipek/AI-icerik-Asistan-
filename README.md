@@ -54,5 +54,6 @@ Analiz yapılacak metnin en az 10 karakter uzunluğunda olması gerekir.
 Uygulama, yapay zekadan gelen yanıtları yapılandırılmış JSON formatında işleyerek hata payını minimize eder.
 
 <img width="1146" height="562" alt="1" src="https://github.com/user-attachments/assets/65f6b42b-277a-456d-892a-0ee624aff9c1" />
-<img width="2816" height="1536" alt="Gemini_Generated_Image_wf8xtswf8xtswf8x" src="https://github.com/user-attachments/assets/b3c7ffa5-fc3d-4303-82a8-573eb6c22d15" />
+<img width="2650" height="1494" alt="Gemini_Generated_Image_i41jogi41jogi41j" src="https://github.com/user-attachments/assets/0a079f30-daca-4b87-96b4-589dfd8b01f8" />
+
 
